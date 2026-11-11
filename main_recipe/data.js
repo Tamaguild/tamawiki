@@ -4446,6 +4446,406 @@ export const recipeTree = [
           },
         ],
       },
+      {
+        id: "more other",
+        label: "More Other",
+        children: [
+          {
+            id: "black flask",
+            label: "Black Flask",
+            recipes: [
+              {
+                grid: [
+                  "", "../items/mob_drops/images/hashofu_body.png", "",
+                  "../items/mob_drops/images/yomotsubi_abdomen_cooked.png", "../items/mob_drops/images/stingerhead_eye.png", "../items/mob_drops/images/yomotsubi_abdomen_cooked.png",
+                  "../items/mob_drops/images/yomotsubi_abdomen_cooked.png", "../items/custom_items/charcoal_sand_ingot.png", "../items/mob_drops/images/yomotsubi_abdomen_cooked.png"
+                ],
+                names: [
+                  "", "Hashofu Body", "",
+                  "Cooked Yomotsubi Abdomen", "Stingerhead Eye", "Cooked Yomotsubi Abdomen",
+                  "Cooked Yomotsubi Abdomen", "Charcoal Sand Ingot", "Cooked Yomotsubi Abdomen"
+                ],
+                links: [
+                  "", PATH.list + "hashofu_body","",
+                  PATH.list + "cooked_yomotsubi_abdomen", PATH.list + "stingerhead_eye", PATH.list + "cooked_yomotsubi_abdomen",
+                  PATH.list + "cooked_yomotsubi_abdomen","", PATH.list + "cooked_yomotsubi_abdomen"
+                ],
+                output: "../items/custom_items/black_flask.png",
+                outputName: "Black Flask",
+                outputLink: ""
+              },
+            ],
+          },
+          {
+            id: "bonfire",
+            label: "Bonfire",
+            recipes: [
+              {
+                grid: [
+                  "../items/vanilla/images/stick.png", "../items/vanilla/images/stick.png", "../items/vanilla/images/stick.png",
+                  "../items/vanilla/images/stick.png", "../items/vanilla/images/flint_and_steel.png", "../items/vanilla/images/stick.png",
+                  "../items/vanilla/images/stick.png", "../items/vanilla/images/campfire.png", "../items/vanilla/images/stick.png"
+                ],
+                names: [
+                  "Stick", "Stick", "Stick",
+                  "Stick", "Flint and Steel", "Stick",
+                  "Stick", "Campfire", "Stick"
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/bonfire.png",
+                outputName: "Bonfire",
+                outputLink: ""
+              },
+            ],
+          },
+          {
+            id: "depth meter",
+            label: "Depth Meter",
+            recipes: [
+              {
+                grid: [
+                  "../items/vanilla/images/cobblestone_slab.png", "../items/mob_drops/images/silkfang_silk.png", "../items/vanilla/images/cobblestone_slab.png",
+                  "../items/vanilla/images/lever.png", "../items/vanilla/images/raw_iron.png", "../items/vanilla/images/lever.png",
+                  "../items/vanilla/images/cobblestone.png", "../items/vanilla/images/cobblestone_slab.png", "../items/vanilla/images/cobblestone.png"
+                ],
+                names: [
+                  "Cobblestone Slab", "Silkfang Silk", "Cobblestone Slab",
+                  "Lever", "Raw Iron", "Lever",
+                  "Cobblestone", "Cobblestone Slab", "Cobblestone"
+                ],
+                links: [
+                  "", PATH.list + "silkfang_silk","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/depth_meter.png",
+                outputName: "Depth Meter",
+                outputLink: ""
+              },
+              {
+                grid: [
+                  "../items/vanilla/images/cobblestone_slab.png", "../items/mob_drops/images/kuongatari_silk.png", "../items/vanilla/images/cobblestone_slab.png",
+                  "../items/vanilla/images/lever.png", "../items/vanilla/images/raw_iron.png", "../items/vanilla/images/lever.png",
+                  "../items/vanilla/images/cobblestone.png", "../items/vanilla/images/cobblestone_slab.png", "../items/vanilla/images/cobblestone.png"
+                ],
+                names: [
+                  "Cobblestone Slab", "Kuongatari Silk", "Cobblestone Slab",
+                  "Lever", "Raw Iron", "Lever",
+                  "Cobblestone", "Cobblestone Slab", "Cobblestone"
+                ],
+                links: [
+                  "", PATH.list + "kuongatari_silk","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/depth_meter.png",
+                outputName: "Depth Meter",
+                outputLink: ""
+              },
+            ],
+          },
+          {
+            id: "flamethrower",
+            label: "Flamethrower",
+            recipes: [
+              {
+                grid: [
+                  "../items/custom_items/charcoal_sand_ingot.png", "../items/mob_drops/images/ikonia_plate.png", "../items/custom_items/flamethrower_fuel.png",
+                  "../items/custom_items/flamethrower_barrel.png", "../items/mob_drops/images/himushi_core.png", "../items/custom_items/charcoal_sand_ingot.png",
+                  "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png"
+                ],
+                names: [
+                  "Charcoal Sand Ingot", "Ikonia Plate", "Flamethrower Fuel",
+                  "Flamethrower Barrel", "Himushi Core", "Charcoal Sand Ingot",
+                  "Charcoal Sand Ingot", "Charcoal Sand Ingot", "Charcoal Sand Ingot"
+                ],
+                links: [
+                  "", PATH.list + "ikonia_plate","",
+                  "", PATH.list + "himushi_core","",
+                  "","",""
+                ],
+                output: "../items/custom_items/flamethrower.png",
+                outputName: "Flamethrower",
+                outputLink: ""
+              },
+            ],
+          },
+          {
+            id: "flamethrower barrel",
+            label: "Flamethrower Barrel",
+            recipes: [
+              {
+                grid: [
+                  "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png",
+                  "../items/vanilla/images/iron_ingot.png", "../items/vanilla/images/iron_ingot.png", "../items/mob_drops/images/ikonia_plate.png",
+                  "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png"
+                ],
+                names: [
+                  "Charcoal Sand Ingot", "Charcoal Sand Ingot", "Charcoal Sand Ingot",
+                  "Iron Ingot", "Iron Ingot", "Ikonia Plate",
+                  "Charcoal Sand Ingot", "Charcoal Sand Ingot", "Charcoal Sand Ingot"
+                ],
+                links: [
+                  "","","",
+                  "","", PATH.list + "ikonia_plate",
+                  "","",""
+                ],
+                output: "../items/custom_items/flamethrower_barrel.png",
+                outputName: "Flamethrower Barrel",
+                outputLink: ""
+              },
+            ],
+          },
+          {
+            id: "flamethrower fuel",
+            label: "Flamethrower Fuel",
+            recipes: [
+              {
+                grid: [
+                  "../items/vanilla/images/iron_ingot.png", "../items/mob_drops/images/himushi_core.png", "../items/vanilla/images/iron_ingot.png",
+                  "../items/mob_drops/images/hammerbeak_feather.png", "../items/mob_drops/images/hammerbeak_feather.png", "../items/mob_drops/images/hammerbeak_feather.png",
+                  "../items/vanilla/images/iron_ingot.png", "../items/vanilla/images/iron_ingot.png", "../items/vanilla/images/iron_ingot.png"
+                ],
+                names: [
+                  "Iron Ingot", "Himushi Core", "Iron Ingot",
+                  "Hammerbeak Feather", "Hammerbeak Feather", "Hammerbeak Feather",
+                  "Iron Ingot", "Iron Ingot", "Iron Ingot"
+                ],
+                links: [
+                  "", PATH.list + "himushi_core","",
+                  PATH.list + "hammerbeak_feather", PATH.list + "hammerbeak_feather", PATH.list + "hammerbeak_feather",
+                  "","",""
+                ],
+                output: "../items/custom_items/flamethrower_fuel.png",
+                outputName: "Flamethrower Fuel (4)",
+                outputLink: ""
+              },
+              {
+                grid: [
+                  "../items/vanilla/images/iron_ingot.png", "../items/mob_drops/images/himushi_core.png", "../items/vanilla/images/iron_ingot.png",
+                  "../items/mob_drops/images/onitsuchi_feather.png", "../items/mob_drops/images/onitsuchi_feather.png", "../items/mob_drops/images/onitsuchi_feather.png",
+                  "../items/vanilla/images/iron_ingot.png", "../items/vanilla/images/iron_ingot.png", "../items/vanilla/images/iron_ingot.png"
+                ],
+                names: [
+                  "Iron Ingot", "Himushi Core", "Iron Ingot",
+                  "Onitsuchi Feather", "Onitsuchi Feather", "Onitsuchi Feather",
+                  "Iron Ingot", "Iron Ingot", "Iron Ingot"
+                ],
+                links: [
+                  "", PATH.list + "himushi_core","",
+                  PATH.list + "onitsuchi_feather", PATH.list + "onitsuchi_feather", PATH.list + "onitsuchi_feather",
+                  "","",""
+                ],
+                output: "../items/custom_items/flamethrower_fuel.png",
+                outputName: "Flamethrower Fuel (4)",
+                outputLink: ""
+              },
+              {
+                grid: [
+                  "../items/vanilla/images/iron_ingot.png", "../items/mob_drops/images/himushi_core.png", "../items/vanilla/images/iron_ingot.png",
+                  "../items/mob_drops/images/cyatoria_feather.png", "../items/mob_drops/images/cyatoria_feather.png", "../items/mob_drops/images/cyatoria_feather.png",
+                  "../items/vanilla/images/iron_ingot.png", "../items/vanilla/images/iron_ingot.png", "../items/vanilla/images/iron_ingot.png"
+                ],
+                names: [
+                  "Iron Ingot", "Himushi Core", "Iron Ingot",
+                  "Cyatoria Feather", "Cyatoria Feather", "Cyatoria Feather",
+                  "Iron Ingot", "Iron Ingot", "Iron Ingot"
+                ],
+                links: [
+                  "", PATH.list + "himushi_core","",
+                  PATH.list + "cyatoria_feather", PATH.list + "cyatoria_feather", PATH.list + "cyatoria_feather",
+                  "","",""
+                ],
+                output: "../items/custom_items/flamethrower_fuel.png",
+                outputName: "Flamethrower Fuel (4)",
+                outputLink: ""
+              },
+              {
+                grid: [
+                  "../items/vanilla/images/iron_ingot.png", "../items/mob_drops/images/himushi_core.png", "../items/vanilla/images/iron_ingot.png",
+                  "../items/mob_drops/images/corpse_weeper_feather.png", "../items/mob_drops/images/corpse_weeper_feather.png", "../items/mob_drops/images/corpse_weeper_feather.png",
+                  "../items/vanilla/images/iron_ingot.png", "../items/vanilla/images/iron_ingot.png", "../items/vanilla/images/iron_ingot.png"
+                ],
+                names: [
+                  "Iron Ingot", "Himushi Core", "Iron Ingot",
+                  "Corpse Weeper Feather", "Corpse Weeper Feather", "Corpse Weeper Feather",
+                  "Iron Ingot", "Iron Ingot", "Iron Ingot"
+                ],
+                links: [
+                  "", PATH.list + "himushi_core","",
+                  PATH.list + "corpse_weeper_feather", PATH.list + "corpse_weeper_feather", PATH.list + "corpse_weeper_feather",
+                  "","",""
+                ],
+                output: "../items/custom_items/flamethrower_fuel.png",
+                outputName: "Flamethrower Fuel (4)",
+                outputLink: ""
+              },
+            ],
+          },
+          {
+            id: "grapple hook",
+            label: "Grapple Hook",
+            recipes: [
+              {
+                grid: [
+                  "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png",
+                  "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png", "../relics/img/treble_winds.png",
+                  "", "../items/custom_items/charcoal_sand_ingot.png", "../items/mob_drops/images/spikewalker_spike.png"
+                ],
+                names: [
+                  "Charcoal Sand Ingot", "Charcoal Sand Ingot", "Charcoal Sand Ingot",
+                  "Charcoal Sand Ingot", "Charcoal Sand Ingot", "Treble Winds",
+                  "", "Charcoal Sand Ingot", "Spikewalker Spike"
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","", PATH.list + "spikewalker_spike"
+                ],
+                output: "../items/custom_items/grapple_hook.png",
+                outputName: "Grapple Hook",
+                outputLink: ""
+              },
+            ],
+          },
+          {
+            id: "haste paste",
+            label: "Haste Paste",
+            recipes: [
+              {
+                grid: [
+                  "../items/mob_drops/images/kagi_tachikiri_pincer.png", "../items/mob_drops/images/squidfly_brain_raw.png", "../items/mob_drops/images/sakuranbo_dust.png",
+                  "", "", "",
+                  "", "", ""
+                ],
+                names: [
+                  "Kagi Tachikiri Pincer", "Squidfly Brain", "Sakuranbo Dust",
+                  "", "", "",
+                  "", "", ""
+                ],
+                links: [
+                  PATH.list + "kagi_tachikiri_pincer", PATH.list + "squidfly_brain", PATH.list + "sakuranbo_dust",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/haste_paste.png",
+                outputName: "Haste Paste (3)",
+                outputLink: ""
+              },
+              {
+                grid: [
+                  "../items/mob_drops/images/kagi_tachikiri_pincer.png", "../items/mob_drops/images/squidfly_brain_cooked.png", "../items/mob_drops/images/sakuranbo_dust.png",
+                  "", "", "",
+                  "", "", ""
+                ],
+                names: [
+                  "Kagi Tachikiri Pincer", "Cooked Squidfly Brain", "Sakuranbo Dust",
+                  "", "", "",
+                  "", "", ""
+                ],
+                links: [
+                  PATH.list + "kagi_tachikiri_pincer", PATH.list + "cooked_squidfly_brain", PATH.list + "sakuranbo_dust",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/haste_paste.png",
+                outputName: "Haste Paste (3)",
+                outputLink: ""
+              },
+            ],
+          },
+          {
+            id: "shrimple bandage",
+            label: "Simple Bandage",
+            recipes: [
+              {
+                grid: [
+                  "", "../items/vanilla/images/paper.png", "",
+                  "../items/vanilla/images/sweet_berries.png", "../items/mob_drops/images/plant_matter.png", "../items/mob_drops/images/mantoyer_horns.png",
+                  "", "../items/vanilla/images/paper.png", ""
+                ],
+                names: [
+                  "", "Paper", "",
+                  "Sweet Berries", "Plant Matter", "Man-toyer Horns",
+                  "", "Paper", ""
+                ],
+                links: [
+                  "","","",
+                  "", PATH.list + "plant_matter", PATH.list + "man_toyer_horns",
+                  "","",""
+                ],
+                output: "../items/custom_items/simple_bandage.png",
+                outputName: "Simple Bandage (2)",
+                outputLink: ""
+              },
+              {
+                grid: [
+                  "", "../items/vanilla/images/paper.png", "",
+                  "../items/vanilla/images/sweet_berries.png", "../items/mob_drops/images/plant_matter.png", "../items/mob_drops/images/chimokami_fang.png",
+                  "", "../items/vanilla/images/paper.png", ""
+                ],
+                names: [
+                  "", "Paper", "",
+                  "Sweet Berries", "Plant Matter", "Chimokami Fang",
+                  "", "Paper", ""
+                ],
+                links: [
+                  "","","",
+                  "", PATH.list + "plant_matter", PATH.list + "chimokami_fang",
+                  "","",""
+                ],
+                output: "../items/custom_items/simple_bandage.png",
+                outputName: "Simple Bandage (2)",
+                outputLink: ""
+              },
+              {
+                grid: [
+                  "", "../items/vanilla/images/paper.png", "",
+                  "../items/vanilla/images/sweet_berries.png", "../items/mob_drops/images/plant_matter.png", "../items/mob_drops/images/yomotsubi_abdomen_raw.png",
+                  "", "../items/vanilla/images/paper.png", ""
+                ],
+                names: [
+                  "", "Paper", "",
+                  "Sweet Berries", "Plant Matter", "Yomotsubi Abdomen",
+                  "", "Paper", ""
+                ],
+                links: [
+                  "","","",
+                  "", PATH.list + "plant_matter", PATH.list + "yomotsubi_abdomen",
+                  "","",""
+                ],
+                output: "../items/custom_items/simple_bandage.png",
+                outputName: "Simple Bandage (2)",
+                outputLink: ""
+              },
+              {
+                grid: [
+                  "", "../items/vanilla/images/paper.png", "",
+                  "../items/vanilla/images/sweet_berries.png", "../items/mob_drops/images/plant_matter.png", "../items/mob_drops/images/yomotsubi_abdomen_cooked.png",
+                  "", "../items/vanilla/images/paper.png", ""
+                ],
+                names: [
+                  "", "Paper", "",
+                  "Sweet Berries", "Plant Matter", "Cooked Yomotsubi Abdomen",
+                  "", "Paper", ""
+                ],
+                links: [
+                  "","","",
+                  "", PATH.list + "plant_matter", PATH.list + "cooked_yomotsubi_abdomen",
+                  "","",""
+                ],
+                output: "../items/custom_items/simple_bandage.png",
+                outputName: "Simple Bandage (2)",
+                outputLink: ""
+              },
+            ],
+          },
+        ],
+      },
     ],
   },
 ];
