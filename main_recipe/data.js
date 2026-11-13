@@ -3438,7 +3438,7 @@ export const recipeTree = [
                   "","",""
                 ],
                 output: "../items/custom_items/night_vision_goggles.png",
-                outputName: "Night Vision Goggle",
+                outputName: "Night Vision Goggles",
                 outputLink: ""
               },
               {
@@ -3458,7 +3458,7 @@ export const recipeTree = [
                   "","",""
                 ],
                 output: "../items/custom_items/night_vision_goggles.png",
-                outputName: "Night Vision Goggle",
+                outputName: "Night Vision Goggles",
                 outputLink: ""
               },
             ],
