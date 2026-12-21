@@ -3330,6 +3330,368 @@ export const recipeTree = [
         ]
       },
       {
+        id: "charcoal",
+        label: "Charcoal",
+        children: [
+          {
+            id: "charcoal sand axe",
+            label: "Charcoal Sand Axe",
+            recipes: [
+              {
+                grid: [
+                  "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png", "",
+                  "../items/custom_items/charcoal_sand_ingot.png", "../items/vanilla/images/stick.png", "",
+                  "", "../items/vanilla/images/stick.png", ""
+                ],
+                names: [
+                  "Charcoal Sand Ingot", "Charcoal Sand Ingot", "",
+                  "Charcoal Sand Ingot", "Stick", "",
+                  "", "Stick", ""
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/charcoal_sand_axe.png",
+                outputName: "Charcoal Sand Axe",
+                outputLink: ""
+              },
+              {
+                grid: [
+                  "", "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png",
+                  "", "../items/custom_items/charcoal_sand_ingot.png", "../items/vanilla/images/stick.png",
+                  "", "", "../items/vanilla/images/stick.png"
+                ],
+                names: [
+                  "", "Charcoal Sand Ingot", "Charcoal Sand Ingot",
+                  "", "Charcoal Sand Ingot", "Stick",
+                  "", "", "Stick"
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/charcoal_sand_axe.png",
+                outputName: "Charcoal Sand Axe",
+                outputLink: ""
+              },
+              {
+                grid: [
+                  "", "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png",
+                  "", "../items/vanilla/images/stick.png", "../items/custom_items/charcoal_sand_ingot.png",
+                  "", "../items/vanilla/images/stick.png", ""
+                ],
+                names: [
+                  "", "Charcoal Sand Ingot", "Charcoal Sand Ingot",
+                  "", "Stick", "Charcoal Sand Ingot",
+                  "", "Stick", ""
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/charcoal_sand_axe.png",
+                outputName: "Charcoal Sand Axe",
+                outputLink: ""
+              },
+              {
+                grid: [
+                  "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png", "",
+                  "../items/vanilla/images/stick.png", "../items/custom_items/charcoal_sand_ingot.png", "",
+                  "../items/vanilla/images/stick.png", "", ""
+                ],
+                names: [
+                  "Charcoal Sand Ingot", "Charcoal Sand Ingot", "",
+                  "Stick", "Charcoal Sand Ingot", "",
+                  "Stick", "", ""
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/charcoal_sand_axe.png",
+                outputName: "Charcoal Sand Axe",
+                outputLink: ""
+              },
+            ],
+          },
+          {
+            id: "charcoal sand dagger",
+            label: "Charcoal Sand Dagger",
+            recipes: [
+              {
+                grid: [
+                  "../items/custom_items/charcoal_sand_ingot.png", "", "",
+                  "../items/custom_items/charcoal_sand_ingot.png", "", "",
+                  "../items/vanilla/images/stick.png", "", ""
+                ],
+                names: [
+                  "Charcoal Sand Ingot", "", "",
+                  "Charcoal Sand Ingot", "", "",
+                  "Stick", "", ""
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/charcoal_sand_dagger.png",
+                outputName: "Charcoal Sand Dagger",
+                outputLink: ""
+              },
+              {
+                grid: [
+                  "", "../items/custom_items/charcoal_sand_ingot.png", "",
+                  "", "../items/custom_items/charcoal_sand_ingot.png", "",
+                  "", "../items/vanilla/images/stick.png", ""
+                ],
+                names: [
+                  "", "Charcoal Sand Ingot", "",
+                  "", "Charcoal Sand Ingot", "",
+                  "", "Stick", ""
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/charcoal_sand_dagger.png",
+                outputName: "Charcoal Sand Dagger",
+                outputLink: ""
+              },
+              {
+                grid: [
+                  "", "", "../items/custom_items/charcoal_sand_ingot.png",
+                  "", "", "../items/custom_items/charcoal_sand_ingot.png",
+                  "", "", "../items/vanilla/images/stick.png"
+                ],
+                names: [
+                  "", "", "Charcoal Sand Ingot",
+                  "", "", "Charcoal Sand Ingot",
+                  "", "", "Stick"
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/charcoal_sand_dagger.png",
+                outputName: "Charcoal Sand Dagger",
+                outputLink: ""
+              },
+            ],
+          },
+          {
+            id: "charcoal sand hoe",
+            label: "Charcoal Sand Hoe",
+            recipes: [
+              {
+                grid: [
+                  "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png", "",
+                  "", "../items/vanilla/images/stick.png", "",
+                  "", "../items/vanilla/images/stick.png", ""
+                ],
+                names: [
+                  "Charcoal Sand Ingot", "Charcoal Sand Ingot", "",
+                  "", "Stick", "",
+                  "", "Stick", ""
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/charcoal_sand_hoe.png",
+                outputName: "Charcoal Sand Hoe",
+                outputLink: ""
+              },
+              {
+                grid: [
+                  "", "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png",
+                  "", "", "../items/vanilla/images/stick.png",
+                  "", "", "../items/vanilla/images/stick.png"
+                ],
+                names: [
+                  "", "Charcoal Sand Ingot", "Charcoal Sand Ingot",
+                  "", "", "Stick",
+                  "", "", "Stick"
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/charcoal_sand_hoe.png",
+                outputName: "Charcoal Sand Hoe",
+                outputLink: ""
+              },
+              {
+                grid: [
+                  "", "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png",
+                  "", "../items/vanilla/images/stick.png", "",
+                  "", "../items/vanilla/images/stick.png", ""
+                ],
+                names: [
+                  "", "Charcoal Sand Ingot", "Charcoal Sand Ingot",
+                  "", "Stick", "",
+                  "", "Stick", ""
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/charcoal_sand_hoe.png",
+                outputName: "Charcoal Sand Hoe",
+                outputLink: ""
+              },
+              {
+                grid: [
+                  "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png", "",
+                  "../items/vanilla/images/stick.png", "", "",
+                  "../items/vanilla/images/stick.png", "", ""
+                ],
+                names: [
+                  "Charcoal Sand Ingot", "Charcoal Sand Ingot", "",
+                  "Stick", "", "",
+                  "Stick", "", ""
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/charcoal_sand_hoe.png",
+                outputName: "Charcoal Sand Hoe",
+                outputLink: ""
+              },
+            ],
+          },
+          {
+            id: "charcoal sand pickaxe",
+            label: "Charcoal Sand Pickaxe",
+            recipes: [
+              {
+                grid: [
+                  "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png",
+                  "", "../items/vanilla/images/stick.png", "",
+                  "", "../items/vanilla/images/stick.png", ""
+                ],
+                names: [
+                  "Charcoal Sand Ingot", "Charcoal Sand Ingot", "Charcoal Sand Ingot",
+                  "", "Stick", "",
+                  "", "Stick", ""
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/charcoal_sand_pickaxe.png",
+                outputName: "Charcoal Sand Pickaxe",
+                outputLink: ""
+              },
+            ],
+          },
+          {
+            id: "charcoal sand shovel",
+            label: "Charcoal Sand Shovel",
+            recipes: [
+              {
+                grid: [
+                  "../items/custom_items/charcoal_sand_ingot.png", "", "",
+                  "../items/vanilla/images/stick.png", "", "",
+                  "../items/vanilla/images/stick.png", "", ""
+                ],
+                names: [
+                  "Charcoal Sand Ingot", "", "",
+                  "Stick", "", "",
+                  "Stick", "", ""
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/charcoal_sand_shovel.png",
+                outputName: "Charcoal Sand Shovel",
+                outputLink: ""
+              },
+              {
+                grid: [
+                  "", "../items/custom_items/charcoal_sand_ingot.png", "",
+                  "", "../items/vanilla/images/stick.png", "",
+                  "", "../items/vanilla/images/stick.png", ""
+                ],
+                names: [
+                  "", "Charcoal Sand Ingot", "",
+                  "", "Stick", "",
+                  "", "Stick", ""
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/charcoal_sand_shovel.png",
+                outputName: "Charcoal Sand Shovel",
+                outputLink: ""
+              },
+              {
+                grid: [
+                  "", "", "../items/custom_items/charcoal_sand_ingot.png",
+                  "", "", "../items/vanilla/images/stick.png",
+                  "", "", "../items/vanilla/images/stick.png"
+                ],
+                names: [
+                  "", "", "Charcoal Sand Ingot",
+                  "", "", "Stick",
+                  "", "", "Stick"
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/charcoal_sand_shovel.png",
+                outputName: "Charcoal Sand Shovel",
+                outputLink: ""
+              },
+            ],
+          },
+          {
+            id: "charcoal sand sickle",
+            label: "Charcoal Sand Sickle",
+            recipes: [
+              {
+                grid: [
+                  "", "../items/custom_items/charcoal_sand_ingot.png", "../items/custom_items/charcoal_sand_ingot.png",
+                  "", "../items/vanilla/images/stick.png", "../items/custom_items/charcoal_sand_ingot.png",
+                  "../items/vanilla/images/stick.png", "", ""
+                ],
+                names: [
+                  "", "Charcoal Sand Ingot", "Charcoal Sand Ingot",
+                  "", "Stick", "Charcoal Sand Ingot",
+                  "Stick", "", ""
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/charcoal_sand_sickle.png",
+                outputName: "Charcoal Sand Sickle",
+                outputLink: ""
+              },
+            ],
+          },
+        ],
+      },
+      {
         id: "ghost seek",
         label: "Ghost Seek",
         children: [
