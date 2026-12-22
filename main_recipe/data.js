@@ -3860,6 +3860,142 @@ export const recipeTree = [
         ]
       },
       {
+        id: "sickles",
+        label: "Sickles",
+        children: [
+          {
+            id: "wooden sickle",
+            label: "Wooden Sickle",
+            recipes: [
+              {
+                grid: [
+                  "", "../items/vanilla/images/plank.png", "../items/vanilla/images/plank.png",
+                  "", "../items/vanilla/images/stick.png", "../items/vanilla/images/plank.png",
+                  "../items/vanilla/images/stick.png", "", ""
+                ],
+                names: [
+                  "", "Wooden Plank", "Wooden Plank",
+                  "", "Stick", "Wooden Plank",
+                  "Stick", "", ""
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/wooden_sickle.png",
+                outputName: "Wooden Sickle",
+                outputLink: ""
+              },
+            ],
+          },
+          {
+            id: "stone sickle",
+            label: "Stone Sickle",
+            recipes: [
+              {
+                grid: [
+                  "", "../items/vanilla/images/cobblestone.png", "../items/vanilla/images/cobblestone.png",
+                  "", "../items/vanilla/images/stick.png", "../items/vanilla/images/cobblestone.png",
+                  "../items/vanilla/images/stick.png", "", ""
+                ],
+                names: [
+                  "", "Cobblestone", "Cobblestone",
+                  "", "Stick", "Cobblestone",
+                  "Stick", "", ""
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/stone_sickle.png",
+                outputName: "Stone Sickle",
+                outputLink: ""
+              },
+            ],
+          },
+          {
+            id: "iron sickle",
+            label: "Iron Sickle",
+            recipes: [
+              {
+                grid: [
+                  "", "../items/vanilla/images/iron_ingot.png", "../items/vanilla/images/iron_ingot.png",
+                  "", "../items/vanilla/images/stick.png", "../items/vanilla/images/iron_ingot.png",
+                  "../items/vanilla/images/stick.png", "", ""
+                ],
+                names: [
+                  "", "Iron Ingot", "Iron Ingot",
+                  "", "Stick", "Iron Ingot",
+                  "Stick", "", ""
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/iron_sickle.png",
+                outputName: "Iron Sickle",
+                outputLink: ""
+              },
+            ],
+          },
+          {
+            id: "golden sickle",
+            label: "Golden Sickle",
+            recipes: [
+              {
+                grid: [
+                  "", "../items/vanilla/images/gold_ingot.png", "../items/vanilla/images/gold_ingot.png",
+                  "", "../items/vanilla/images/stick.png", "../items/vanilla/images/gold_ingot.png",
+                  "../items/vanilla/images/stick.png", "", ""
+                ],
+                names: [
+                  "", "Gold Ingot", "Gold Ingot",
+                  "", "Stick", "Gold Ingot",
+                  "Stick", "", ""
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/golden_sickle.png",
+                outputName: "Golden Sickle",
+                outputLink: ""
+              },
+            ],
+          },
+          {
+            id: "diamond sickle",
+            label: "Diamond Sickle",
+            recipes: [
+              {
+                grid: [
+                  "", "../items/vanilla/images/diamond.png", "../items/vanilla/images/diamond.png",
+                  "", "../items/vanilla/images/stick.png", "../items/vanilla/images/diamond.png",
+                  "../items/vanilla/images/stick.png", "", ""
+                ],
+                names: [
+                  "", "Diamond", "Diamond",
+                  "", "Stick", "Diamond",
+                  "Stick", "", ""
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/diamond_sickle.png",
+                outputName: "Diamond Sickle",
+                outputLink: ""
+              },
+            ],
+          },
+        ],
+      },
+      {
         id: "spined targe",
         label: "Spined Targe",
         children: [
