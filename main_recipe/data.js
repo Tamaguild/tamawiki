@@ -5342,6 +5342,58 @@ export const recipeTree = [
               },
             ],
           },
+          {
+            id: "demonfish on a stick",
+            label: "Demonfish on a Stick",
+            recipes: [
+              {
+                grid: [
+                  "../items/mob_drops/images/raw_demonfish.png", "../items/vanilla/images/fishing_rod.png", "",
+                  "", "", "",
+                  "", "", ""
+                ],
+                names: [
+                  "Raw Demonfish", "Fishing Rod", "",
+                  "", "", "",
+                  "", "", ""
+                ],
+                links: [
+                  PATH.list + "raw_demonfish","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/demonfish_on_a_stick.png",
+                outputName: "Demonfish on a Stick",
+                outputLink: ""
+              },
+            ],
+          },
+          {
+            id: "tesuchi scale on a stick",
+            label: "Tesuchi Scale on a Stick",
+            recipes: [
+              {
+                grid: [
+                  "../items/mob_drops/images/tesuchi_scales.png", "../items/vanilla/images/fishing_rod.png", "",
+                  "", "", "",
+                  "", "", ""
+                ],
+                names: [
+                  "Tesuchi Scales", "Fishing Rod", "",
+                  "", "", "",
+                  "", "", ""
+                ],
+                links: [
+                  PATH.list + "tesuchi_scales","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/tesuchi_scale_on_a_stick.png",
+                outputName: "Tesuchi Scale on a Stick",
+                outputLink: ""
+              },
+            ],
+          },
         ],
       },
     ],
