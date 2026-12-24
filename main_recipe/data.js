@@ -5394,6 +5394,32 @@ export const recipeTree = [
               },
             ],
           },
+          {
+            id: "knife",
+            label: "Knife",
+            recipes: [
+              {
+                grid: [
+                  "../items/vanilla/images/stick.png", "../items/vanilla/images/iron_ingot.png", "",
+                  "", "", "",
+                  "", "", ""
+                ],
+                names: [
+                  "Stick", "Iron Ingot", "",
+                  "", "", "",
+                  "", "", ""
+                ],
+                links: [
+                  "","","",
+                  "","","",
+                  "","",""
+                ],
+                output: "../items/custom_items/knife.png",
+                outputName: "Knife (8)",
+                outputLink: ""
+              },
+            ],
+          },
         ],
       },
     ],
